@@ -62,6 +62,3 @@ AG-News-MultiKernel-CNN/
     ├── test_results.csv
     └── label_names.json
 ```
-
-## Author
-AG News Multi-Kernel CNN Text Classification Project
